@@ -7,6 +7,9 @@
   vars,
   ...
 }:
+let
+  luaAssignments = lib.generators.toLua { asBindings = true; } vars;
+in
 {
   imports = [
     ./modules/home/window_manager
@@ -44,4 +47,5 @@
 
     XDG_DATA_DIRS = "$XDG_DATA_DIRS:${pkgs.gtk3}/share/gsettings-schemas/${pkgs.gtk3.name}";
   };
+  xdg.configFile."hypr/vars.lua".text = luaAssignments;
 }

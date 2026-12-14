@@ -13,6 +13,7 @@ let
       [
         spotify
         discord
+        bambu-studio
       ]
     else
       with pkgs;
@@ -103,6 +104,7 @@ in
       wlr-randr
       wl-mirror
       zenity # zapfast needs
+      playerctl
 
       # --- Desktop Apps ---
       zapfast
@@ -121,6 +123,8 @@ in
       hypridle
       hyprpicker
       hyprshot
+      dunst
+      hyprlock
 
       # --- System Utilities ---
       kdePackages.qtwayland

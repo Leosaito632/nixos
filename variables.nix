@@ -10,4 +10,6 @@
 
   mainMonitor = "DP-1";
   secondMonitor = "HDMI-A-1";
+
+  mainMod = "SUPER";
 }

@@ -1,8 +1,8 @@
 { inputs, ... }:
 {
   imports = [
-    #     ./hyprland
-    ./mangowm
+    ./hyprland
+    # ./mangowm
   ];
 
 }

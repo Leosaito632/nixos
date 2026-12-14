@@ -1,10 +1,15 @@
-{ pkgs, lib, ... }:
+{
+  pkgs,
+  lib,
+  config,
+  ...
+}:
 {
   services.greetd = {
     enable = true;
     settings = {
       default_session = {
-        command = lib.getExe' pkgs.tuigreet "tuigreet --cmd mango --remember --time";
+        command = "${pkgs.tuigreet}/bin/tuigreet --sessions ${config.services.displayManager.sessionData.desktops}/share/wayland-sessions --remember --time";
       };
     };
   };

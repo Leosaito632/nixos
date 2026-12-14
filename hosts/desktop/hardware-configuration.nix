@@ -25,6 +25,15 @@
   boot.kernelModules = [ "kvm-intel" ];
   boot.kernelPackages = pkgs.linuxPackages;
   boot.extraModulePackages = [ ];
+  boot.blacklistedKernelModules = [
+    "tpm"
+    "tpm_tis"
+    "tpm_tis_core"
+    "tpm_crb"
+    "tpm_crb_ffa"
+    "tpm_ftpm_tee"
+    "tpm_vtpm_proxy"
+  ];
 
   fileSystems."/" = {
     device = "/dev/disk/by-uuid/3e079932-4b47-44d2-8fb0-e722e7541d70";

@@ -1,103 +1,50 @@
 { pkgs, vars, ... }:
 {
-  imports = [
-    ./binds.nix
-    ./window-rules.nix
-    ./monitors.nix
-    ./hypridle.nix
-  ];
+  xdg.dataFile."hypr/stubs".source = "${pkgs.hyprland}/share/hypr/stubs"; # Lua Stubs
 
   wayland.windowManager.hyprland = {
     enable = true;
     xwayland.enable = true;
-    configType = "hyprlang";
+    configType = "lua";
+    extraLuaFiles = {
 
-    # plugins = [ ... ];
-
-    settings = {
-
-      #################
-      ### AUTOSTART ###
-      #################
-      exec-once = [
-        "nm-applet"
-        "noctalia"
-        "wl-paste --type text --watch cliphist store"
-        "wl-paste --type image --watch cliphist store"
-        "whatsie"
-        "quicknote"
-      ];
-
-      ##############
-      ### CURSOR ###
-      ##############
-      cursor = {
-        no_hardware_cursors = false;
+      "binds" = {
+        content = ./binds.lua;
+        autoLoad = true;
       };
 
-      #####################
-      ### LOOK AND FEEL ###
-      #####################
-      general = {
-        gaps_in = 5;
-        gaps_out = 7;
-        resize_on_border = false;
-        allow_tearing = false;
-        layout = "dwindle";
+      "monitors" = {
+        content = ./monitors.lua;
+        autoLoad = true;
       };
 
-      decoration = {
-        rounding = 10;
-        active_opacity = 1.0;
-        inactive_opacity = 0.94;
-
-        blur = {
-          enabled = true;
-          size = 3;
-          passes = 1;
-          vibrancy = 0.1696;
-        };
+      "window-rules" = {
+        content = ./window-rules.lua;
+        autoLoad = true;
       };
 
-      animations = {
-        enabled = true;
-        bezier = "myBezier, 0.05, 0.9, 0.1, 1.05";
-        animation = [
-          "windows, 1, 7, myBezier"
-          "windowsOut, 1, 7, default, popin 80%"
-          "border, 1, 10, default"
-          "borderangle, 1, 8, default"
-          "fade, 1, 7, default"
-          "workspaces, 1, 6, default"
-          "specialWorkspace, 1, 6, myBezier, slidevert"
-        ];
+      "workspace-rules" = {
+        content = ./workspace-rules.lua;
+        autoLoad = true;
       };
 
-      dwindle = {
-        preserve_split = true;
-        special_scale_factor = 0.9;
+      "autostart" = {
+        content = ./autostart.lua;
+        autoLoad = true;
       };
 
-      misc = {
-        disable_hyprland_logo = true;
-        allow_session_lock_restore = true;
+      "look-and-feel" = {
+        content = ./look-and-feel.lua;
+        autoLoad = true;
       };
 
-      #############
-      ### INPUT ###
-      #############
-      input = {
-        kb_layout = "br,us";
-        kb_variant = "abnt2,";
-        numlock_by_default = true;
-        follow_mouse = 1;
-        sensitivity = 0;
-        touchpad = {
-          natural_scroll = true;
-        };
+      "input" = {
+        content = ./input.lua;
+        autoLoad = true;
       };
-
-      gesture = "3, horizontal, workspace";
     };
+    extraConfig = ''
+      require("noctalia").apply_theme()
+    '';
   };
 }

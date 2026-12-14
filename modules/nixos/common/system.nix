@@ -24,6 +24,14 @@ in
     efiSysMountPoint = "/boot";
   };
 
+  virtualisation.libvirtd = {
+    enable = true;
+    qemu = {
+      package = pkgs.qemu_full;
+      swtpm.enable = true;
+    };
+  };
+
   boot.loader.grub = {
     enable = true;
     efiSupport = true;
@@ -114,9 +122,11 @@ in
   # GUI
   ####
 
-  programs.mango = {
-    enable = true;
-  };
+  #   programs.mango = {
+  #     enable = true;
+  #   };
+
+  programs.hyprland.enable = true;
 
   services.xserver.enable = true;
 
@@ -207,6 +217,8 @@ in
     extra-trusted-public-keys = [
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
     ];
+    cores = 10;
+    max-jobs = 2;
   };
   system.stateVersion = "25.05";
 
