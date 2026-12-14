@@ -24,6 +24,7 @@ hl.bind(mainMod .. "+ BACKSPACE", hl.dsp.exec_cmd("noctalia msg panel-toggle ses
 hl.bind(mainMod .. "+ L", hl.dsp.exec_cmd("noctalia msg session lock"))
 hl.bind(mainMod .. "+ V", hl.dsp.exec_cmd("noctalia msg panel-toggle clipboard"))
 hl.bind(mainMod .. "+ SUPER_L", hl.dsp.exec_cmd("noctalia msg panel-toggle control-center"), { release = true })
+hl.bind(mainMod .. "+ D", hl.dsp.exec_cmd("noctalia msg annotate"))
 -- Screenshot
 hl.bind(mainMod .. "+ SHIFT + S", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
 hl.bind(mainMod .. "+ PRINT", hl.dsp.exec_cmd("noctalia msg screenshot-fullscreen all"))

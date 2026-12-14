@@ -31,7 +31,7 @@ hl.window_rule({
 	},
 	opacity = "0.9 0.8",
 	float = true,
-	size = { "monitor_w * 0.6", "monitor_h * 0.6" },
+	size = { "monitor_w * 0.75", "monitor_h * 0.75" },
 	center = true,
 })
 
@@ -40,7 +40,7 @@ hl.window_rule({
 		class = "dev.noctalia.Noctalia",
 	},
 	float = true,
-	size = { "monitor_w * 0.6", "monitor_h * 0.6" },
+	size = { "monitor_w * 0.8", "monitor_h * 0.8" },
 	center = true,
 })
 

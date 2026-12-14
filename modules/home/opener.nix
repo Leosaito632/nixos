@@ -20,6 +20,8 @@
       "x-scheme-handler/https" = [ "zen-twilight.desktop" ];
       "x-scheme-handler/about" = [ "zen-twilight.desktop" ];
       "x-scheme-handler/unknown" = [ "zen-twilight.desktop" ];
+
+      "inode/directory" = [ "org.gnome.Nautilus.desktop" ];
     };
   };
 }
