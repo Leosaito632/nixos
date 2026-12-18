@@ -21,13 +21,17 @@
       # inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    mangowm = {
-      url = "github:mangowm/mango";
+    nix4nvchad = {
+      url = "github:nix-community/nix4nvchad";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    nix4nvchad = {
-      url = "github:nix-community/nix4nvchad";
+    #    darling-lol = {
+    #      url = "github:Leosaito632/darling-lol";
+    #    };
+
+    metrolist = {
+      url = "github:MetrolistGroup/Metrolist";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
@@ -37,7 +41,6 @@
       self,
       nixpkgs,
       home-manager,
-      mangowm,
       ...
     }:
 
@@ -46,7 +49,6 @@
       userSettings = import ./variables.nix;
       commonModules = [
         home-manager.nixosModules.home-manager
-        mangowm.nixosModules.mango
       ];
       homeManagerCommon = {
         home-manager = {

@@ -27,7 +27,11 @@ in
 
   # Secret Service
   services.gnome-keyring.enable = true;
-  home.packages = [ pkgs.gcr_4 ]; # Provides org.gnome.keyring.SystemPrompter
+  home.packages = [
+    pkgs.gcr_4
+    #    inputs.darling-lol.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.metrolist.packages.${pkgs.stdenv.hostPlatform.system}.default
+  ]; # Provides org.gnome.keyring.SystemPrompter
 
   home.sessionVariables = {
     BROWSER = vars.browser;
