@@ -48,6 +48,14 @@ in
       default = {
         extensions = default-extensions;
       };
+      rust = {
+        extensions =
+          with pkgs.vscode-extensions;
+          [
+            rust-lang.rust-analyzer
+          ]
+          ++ default-extensions;
+      };
     };
   };
 
