@@ -1,23 +1,5 @@
 {
   "nodes": {
-    "darling-lol": {
-      "inputs": {
-        "nixpkgs": "nixpkgs"
-      },
-      "locked": {
-        "lastModified": 1797545379,
-        "narHash": "sha256-t7RIqq6Pywq81zShjhHefzuYcaW1wJXTHsbvefmNGu4=",
-        "owner": "Leosaito632",
-        "repo": "darling-lol",
-        "rev": "2ca4c8f3ff0e7ec0cc6bae2c07271d0c44e6f28c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Leosaito632",
-        "repo": "darling-lol",
-        "type": "github"
-      }
-    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -66,11 +48,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797545122,
-        "narHash": "sha256-hbPckVcXoRVaRkJ7ZqHHOfUkFlpLDjO1XZf2PKER93Q=",
+        "lastModified": 1797563345,
+        "narHash": "sha256-KWDmebGPdnMrjYfWbRhaJI2/PYFv1ZZjBAzr97Lstbg=",
         "owner": "MetrolistGroup",
         "repo": "Metrolist",
-        "rev": "29ac748fd5a878d4ddf665feec72b8e0be8ebb3c",
+        "rev": "9ee387b9a13fb3f98cbd42ba4e6af2bc4791ec61",
         "type": "github"
       },
       "original": {
@@ -102,22 +84,6 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1791956154,
-        "narHash": "sha256-jBYGPi4udQ9uo4KQp9m2J0546nJVQitG15gvZSaVVAs=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "55bfb4d7437bd4e09ab7cba58a43bd68eb310044",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "55bfb4d7437bd4e09ab7cba58a43bd68eb310044",
-        "type": "github"
-      }
-    },
-    "nixpkgs_2": {
-      "locked": {
         "lastModified": 1797460341,
         "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "NixOS",
@@ -132,7 +98,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_3": {
+    "nixpkgs_2": {
       "locked": {
         "lastModified": 1796840808,
         "narHash": "sha256-/BtPGTioJrhfoKmAmXocXl74Wx/yhWGm0HCiJ/Fvmmk=",
@@ -147,14 +113,14 @@
     },
     "noctalia": {
       "inputs": {
-        "nixpkgs": "nixpkgs_3"
+        "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797479851,
-        "narHash": "sha256-WxQqawv1izGMi0lyIfLq/+siSynPmP8s6yaB5VqXN44=",
+        "lastModified": 1797547048,
+        "narHash": "sha256-fZ+PYHkKYtkPn10XNxlVYh6Zdl2kbsWQeccfJKEp4Ns=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "eb5fdb2fbfef43e19ff10a534484e714e583844b",
+        "rev": "0018fbb1cc287f9d1a96d5e678b6e97db536d99b",
         "type": "github"
       },
       "original": {
@@ -183,11 +149,10 @@
     },
     "root": {
       "inputs": {
-        "darling-lol": "darling-lol",
         "home-manager": "home-manager",
         "metrolist": "metrolist",
         "nix4nvchad": "nix4nvchad",
-        "nixpkgs": "nixpkgs_2",
+        "nixpkgs": "nixpkgs",
         "noctalia": "noctalia",
         "zen-browser": "zen-browser"
       }
@@ -200,11 +165,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797404252,
-        "narHash": "sha256-MjWVhhPcmJ4XR01ZtWt2qhhk7b/wcNjwQWZZK71N4Xk=",
+        "lastModified": 1797556629,
+        "narHash": "sha256-orxftB6R2Y8RGMtcNyvl6rDz81o6MlTXODvMnaL+CqM=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "4e50f8583c504ec76f270d7ad481f6e63ada0b30",
+        "rev": "39d32b6d85a017ded83395cf74b350c4589cdf1b",
         "type": "github"
       },
       "original": {

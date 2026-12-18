@@ -1,5 +1,18 @@
-{ pkgs, vars, ... }:
 {
+  pkgs,
+  vars,
+  hostName,
+  lib,
+  ...
+}:
+let
+  workspaceRulesFile =
+    if hostName == "desktop" then ./workspace-rules-desktop.lua else ./workspace-rules-laptop.lua;
+  monitorFile = if hostName == "desktop" then ./monitors-desktop.lua else ./monitors-laptop.lua;
+  luaAssignments = lib.generators.toLua { asBindings = true; } vars;
+in
+{
+  xdg.configFile."hypr/vars.lua".text = luaAssignments;
   xdg.dataFile."hypr/stubs".source = "${pkgs.hyprland}/share/hypr/stubs"; # Lua Stubs
 
   wayland.windowManager.hyprland = {
@@ -14,7 +27,7 @@
       };
 
       "monitors" = {
-        content = ./monitors.lua;
+        content = monitorFile;
         autoLoad = true;
       };
 
@@ -24,7 +37,7 @@
       };
 
       "workspace-rules" = {
-        content = ./workspace-rules.lua;
+        content = workspaceRulesFile;
         autoLoad = true;
       };
 
