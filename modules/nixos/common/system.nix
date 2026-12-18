@@ -122,10 +122,6 @@ in
   # GUI
   ####
 
-  #   programs.mango = {
-  #     enable = true;
-  #   };
-
   programs.hyprland.enable = true;
 
   services.xserver.enable = true;
