@@ -123,7 +123,7 @@ in
       hypridle
       hyprpicker
       hyprshot
-      dunst
+      # dunst
       hyprlock
 
       # --- System Utilities ---
